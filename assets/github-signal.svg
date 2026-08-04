@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="GitHub signal: most commits ship through private enterprise repos. The public footprint is a deliberate sample: 12 public repos, 4 archived papers with DOIs, and 7 live studios.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="GitHub signal. Most commits ship through private enterprise repos. The public footprint is a deliberate sample of 12 public repos, 4 Zenodo DOIs across 3 research projects, and 7 live studios.">
   <defs>
     <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#62e6ff"/>
@@ -34,7 +34,7 @@
       <rect x="64" y="142" width="156" height="38" rx="19" fill="none" stroke="#62e6ff" stroke-opacity="0.45"/>
       <text x="142" y="166" text-anchor="middle" fill="#62e6ff">12 public repos</text>
       <rect x="232" y="142" width="244" height="38" rx="19" fill="none" stroke="#a78bfa" stroke-opacity="0.5"/>
-      <text x="354" y="166" text-anchor="middle" fill="#a78bfa">4 archived papers · DOIs</text>
+      <text x="354" y="166" text-anchor="middle" fill="#a78bfa">4 Zenodo DOIs · 3 projects</text>
       <rect x="488" y="142" width="150" height="38" rx="19" fill="none" stroke="#f471b5" stroke-opacity="0.45"/>
       <text x="563" y="166" text-anchor="middle" fill="#f471b5">7 live studios</text>
       <text x="1216" y="167" text-anchor="end" fill="#5b6886" font-size="12.5">the public graph is the tip, not the iceberg</text>
