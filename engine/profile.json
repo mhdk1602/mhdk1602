@@ -1,0 +1,46 @@
+{
+  "login": "mhdk1602",
+  "name": "Dinesh Hari",
+  "kicker": "ENGINEERING × RESEARCH",
+  "roles": [
+    "Lead AI Engineer · BCG X",
+    "PhD Candidate · Data Governance & Institutional Theory"
+  ],
+  "tagline": "Fractal structure in indexes, governance, and markets",
+  "plates": [
+    ["about", "ABOUT", "cantor"],
+    ["research", "RESEARCH", "koch"],
+    ["labs", "LABS", "dragon"],
+    ["engineering", "ENGINEERING", "sierpinski"],
+    ["signal", "SIGNAL", "hilbert"]
+  ],
+  "links": [
+    ["linkedin", "LINKEDIN", "", "cyan"],
+    ["orcid", "ORCID", "0009-0003-1036-9477", "violet"],
+    ["labs", "LIVE LABS", "mhdk1602.github.io", "pink"]
+  ],
+  "sigils": [
+    "multiscale-governance-descriptors",
+    "fractal-pv-coupling",
+    "hurst-aware-partitioning",
+    "fractal-ann-diagnostics",
+    "fractal-indexing-viz",
+    "fractal-pv-dashboard",
+    "python_training",
+    "galatiq-invoice-processing",
+    "cursor-hud-themes"
+  ],
+  "stack": [
+    ["Languages", ["Python", "TypeScript", "React", "Next.js", "FastAPI", "Flask", "GraphQL", "Apollo GraphQL"]],
+    ["Data", ["Snowflake", "dbt", "Postgres", "DynamoDB", "Redis", "Elasticsearch", "Apache Spark", "Hasura"]],
+    ["AI and research", ["PyTorch", "TensorFlow", "scikit-learn", "LangChain", "Anthropic Claude", "NetworkX"]],
+    ["Platform", ["AWS", "Azure", "Docker", "Kubernetes", "Terraform", "GitHub Actions", "HashiCorp Vault", "Octopus Deploy"]]
+  ],
+  "facts": {
+    "zenodo_dois": 4,
+    "research_projects": 3,
+    "live_labs": 7,
+    "notebooks": 84,
+    "chapters": 17
+  }
+}

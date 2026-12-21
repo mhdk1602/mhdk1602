@@ -1,0 +1,6 @@
+engine/cache/
+out/
+.scratch/
+__pycache__/
+*.pyc
+.DS_Store
