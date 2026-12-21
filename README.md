@@ -1,39 +1,103 @@
-<p align="center">
-  <img src="assets/profile-hero-v4.svg" alt="Dinesh Hari, Lead AI Engineer, PhD Candidate, BCG X" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-narrow.svg">
+  <img src="assets/hero.svg" alt="Dinesh Hari. Lead AI Engineer at BCG X. PhD candidate in data governance and institutional theory. The background is an endless zoom into the Mandelbrot set." width="100%">
+</picture>
 
 <p align="center">
-  <img src="assets/typing-banner.svg" alt="Production ML systems and data platforms · Multi-agent AI architectures · Fractal and governance research, peer-archived · Seven interactive labs live on GitHub Pages · 90+ internal docs, 200K+ words shipped" width="620">
+  <a href="https://www.linkedin.com/in/dinesh-m-039533189/"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="34"></a>
+  <a href="https://orcid.org/0009-0003-1036-9477"><img src="assets/link-orcid.svg" alt="ORCID 0009-0003-1036-9477" height="34"></a>
+  <a href="https://mhdk1602.github.io/python_training/"><img src="assets/link-labs.svg" alt="Live labs at mhdk1602.github.io" height="34"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dinesh-m-039533189/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://orcid.org/0009-0003-1036-9477"><img src="https://img.shields.io/badge/ORCID-0009--0003--1036--9477-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-  <a href="https://mhdk1602.github.io/python_training/"><img src="https://img.shields.io/badge/LIVE_STUDIOS-mhdk1602.github.io-7C5CFF?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mhdk1602&color=7c5cff&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plate-01-about-narrow.svg">
+  <img src="assets/plate-01-about.svg" alt="About" width="100%">
+</picture>
 
----
+I lead a team at BCG X that builds production ML systems, data platforms, and full-stack AI applications. Most of that work is in private repositories. The public repositories here are a deliberate sample. They hold a data engineering curriculum, a multi-agent pipeline, and a research program on fractal structure in indexes, governance, and markets.
 
-## About
+Before BCG X, I spent six years in cloud consulting and built data platforms at Vanguard.
 
-I lead a team at BCG X that builds production ML systems, data platforms, and full-stack AI applications. Most of my work ships through private enterprise repos, so the public ones here are a deliberate sample. Structured curricula, multi-agent architectures, entity resolution on messy real-world data, and a research program on fractal structure in indexes, governance, and markets.
+I write a lot of documentation, more than 200,000 words across projects. Most engineering teams, I think, fail in the gap between code that works and code that someone else can maintain.
 
-Previously built data platforms at Vanguard across six years of cloud consulting. PhD research focuses on data governance and institutional theory, with empirical work on what the topology of a real lineage graph can and cannot tell you about how well that data is governed.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plate-02-research-narrow.svg">
+  <img src="assets/plate-02-research.svg" alt="Research" width="100%">
+</picture>
 
-I write a lot of documentation (200K+ words across projects) because the gap between *it works* and *someone else can maintain it* is where most engineering orgs fail.
+I am a PhD candidate in Information Technology at the University of the Cumberlands. My dissertation asks why organizations adopt data governance and metadata management in the form they do.
 
-**Right now.** Instrumenting governance regimes. Chapter 13 of the curriculum turns decoupling between formal policy and operational practice into something you can measure, and the roadmap (chapters 15-18) extends that into orchestration, data contracts, lakehouse internals, and governance telemetry.
+Institutional theory holds that organizations adopt a practice for two kinds of reason. Some practices make the organization more efficient, and others are adopted because the organization's environment expects them. DiMaggio and Powell (1983) name three sources of that expectation. Coercive pressure comes from regulators and contracts, mimetic pressure comes from copying peers under uncertainty, and normative pressure comes from the standards of a profession.
 
----
+I apply that framework to knowledge-intensive professional services firms. These firms are subject to governance pressure on the data they hold, and they pass pressure on through the advice they give. As far as I can find, the empirical data governance literature has not studied them.
 
-## Seven Labs That Run in Your Browser
+The design is a qualitative case study built on interviews with data engineers, data stewards, metadata specialists, and governance leads. The interview protocol uses vignettes, which are short governance scenarios that each isolate one kind of pressure. A participant can reason about a scenario without disclosing anything proprietary.
 
-No install, no notebook server. Each one makes a hard idea visible at the speed of a click.
+The fractal research program runs alongside the dissertation. Three of its projects have public Zenodo records, four records in total. The Zenodo archive gives each record a DOI and a version history, with no journal review. Each DOI listed here is a concept DOI, which always resolves to the current version.
+
+<a href="https://github.com/mhdk1602/multiscale-governance-descriptors"><img src="assets/sigil-multiscale-governance-descriptors.svg" alt="" align="left" width="17%"></a>
+
+**[`multiscale-governance-descriptors`](https://github.com/mhdk1602/multiscale-governance-descriptors)** · [DOI 10.5281/zenodo.20099999](https://doi.org/10.5281/zenodo.20099999)
+
+Lineage topology under-determines governance maturity, and that negative result is the contribution. A spectral-gap correlation with documentation rate (Spearman `rho = -0.71`) collapses to `p = 1.000` under layer-stratified permutation. Architecture produced that signal through the source, staging, and mart layers, and governance did not explain it. The node-level classifier that does work reproduces the centrality finding of Chen et al. (2023) on the same graphs through PageRank and out-degree. None of this project's D1 to D4 descriptors is in that model.
+
+<br clear="left">
+
+<a href="https://github.com/mhdk1602/fractal-pv-coupling"><img src="assets/sigil-fractal-pv-coupling.svg" alt="" align="left" width="17%"></a>
+
+**[`fractal-pv-coupling`](https://github.com/mhdk1602/fractal-pv-coupling)** · [DOI 10.5281/zenodo.19611543](https://doi.org/10.5281/zenodo.19611543)
+
+Volatility persistence and volume persistence co-evolve within firms across 488 S&P 500 equities. The within-firm correlation has mean `r = 0.531` and median `0.615`, and it is positive in 92.7% of firms and in all eleven GICS sectors. The coupling index has no firm-conditional forecast power for forward illiquidity. An earlier positive result came from a share-volume Amihud denominator that picked up price level. Under the standard dollar-volume convention, the 95% CI rules out any standardized effect above `0.10` SD.
+
+<br clear="left">
+
+<a href="https://github.com/mhdk1602/hurst-aware-partitioning"><img src="assets/sigil-hurst-aware-partitioning.svg" alt="" align="left" width="17%"></a>
+
+**[`hurst-aware-partitioning`](https://github.com/mhdk1602/hurst-aware-partitioning)** · [code and pre-registration DOI 10.5281/zenodo.20188013](https://doi.org/10.5281/zenodo.20188013) · [paper DOI 10.5281/zenodo.20192400](https://doi.org/10.5281/zenodo.20192400)
+
+This is a pre-registered benchmark of Hurst-aware chunk-boundary partitioning against TimescaleDB-style and CUSUM baselines on long-range-dependent series. The release holds the protocol and the scaffolding. It has no results on the registered datasets yet.
+
+<br clear="left">
+
+<a href="https://github.com/mhdk1602/fractal-ann-diagnostics"><img src="assets/sigil-fractal-ann-diagnostics.svg" alt="" align="left" width="17%"></a>
+
+**[`fractal-ann-diagnostics`](https://github.com/mhdk1602/fractal-ann-diagnostics)** · v0.3 draft protocol
+
+The project is now FractalGuard RAG. Authorization decides what a retrieval system may search, and query-local geometry prices the search effort inside that authorized slice. Indexes are built from authorized rows only, and a second policy decision rechecks every returned ID before emission. A DOI is reserved and not yet minted, and the repository holds no confirmatory finding yet.
+
+<br clear="left">
+
+<a href="https://github.com/mhdk1602/fractal-indexing-viz"><img src="assets/sigil-fractal-indexing-viz.svg" alt="" align="left" width="17%"></a>
+
+**[`fractal-indexing-viz`](https://github.com/mhdk1602/fractal-indexing-viz)** · companion to the indexing program
+
+This Streamlit app shows the fractal mathematics inside production indexes. Its views include a Hilbert curve under a D2 heatmap, HNSW layers colored by local intrinsic dimensionality, a streaming MFDFA spectrum, and a box-counting walk-through.
+
+<br clear="left">
+
+<a href="https://github.com/mhdk1602/fractal-pv-dashboard"><img src="assets/sigil-fractal-pv-dashboard.svg" alt="" align="left" width="17%"></a>
+
+**[`fractal-pv-dashboard`](https://github.com/mhdk1602/fractal-pv-dashboard)** · [open the app](https://fractal-pv.streamlit.app)
+
+This Streamlit dashboard is an interactive explorer for the price-volume coupling paper.
+
+<br clear="left">
+<br>
+
+In the price-volume paper I return to a question from my 2013 master's thesis at the Institute of Telecommunications, King's College London. Enzo De Sena supervised that thesis. It asked whether the fractal dimension of a stock's price series relates to its average trading volume across NYSE listings. It found a weak but significant association. Thirteen years later I tested the same question with DFA, block bootstrap, and two-way clustered panel inference on 488 firms. The coupling holds within firms (mean `r = 0.531`) and is about three times weaker across them (`r = 0.18`). The [original 2013 report](https://github.com/mhdk1602/fractal-pv-coupling/blob/master/research/lineage/hari_2013_msc_fractal_modelling_kcl.pdf) is in the repository.
+
+I am looking for collaborators on governance-graph descriptors, fractal indexing benchmarks, and replications of the pre-registered studies. LinkedIn is the fastest way to reach me, and an issue on the relevant repository is the fastest way to start.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plate-03-labs-narrow.svg">
+  <img src="assets/plate-03-labs.svg" alt="Labs" width="100%">
+</picture>
+
+Seven labs run in the browser with no install and no notebook server. Each lab makes one hard idea visible.
 
 | Lab | One hard idea, made visible |
 |---|---|
-| [Indexing Studio](https://mhdk1602.github.io/python_training/indexing-studio.html) | Watch a Hilbert curve fill a 32×32 grid, then see why Iceberg adopted it in 2025. |
+| [Indexing Studio](https://mhdk1602.github.io/python_training/indexing-studio.html) | Animate a Hilbert curve through a 32×32 grid, then drag a query box and watch the page-fetch count change. |
 | [Orchestration Studio](https://mhdk1602.github.io/python_training/orchestration-studio.html) | Materialize an asset graph in dependency order, then watch a failure's blast radius spread. |
 | [Governance Studio](https://mhdk1602.github.io/python_training/governance-studio.html) | Sketch a multi-scale pressure field and watch translation drift compound from regulator to practitioner. |
 | [Fractal Graphs](https://mhdk1602.github.io/python_training/fractal-graphs.html) | A time series is a graph in disguise. So is a lineage DAG. |
@@ -41,88 +105,68 @@ No install, no notebook server. Each one makes a hard idea visible at the speed 
 | [Ranking Lab](https://mhdk1602.github.io/python_training/ranking-lab.html) | Hybrid search and reranking scored with MRR and NDCG. |
 | [Embeddings Bridge](https://mhdk1602.github.io/python_training/embeddings-bridge.html) | From raw text to vectors to grounded retrieval, traced step by step. |
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plate-04-engineering-narrow.svg">
+  <img src="assets/plate-04-engineering.svg" alt="Engineering" width="100%">
+</picture>
 
-## Featured Engineering
+<a href="https://github.com/mhdk1602/python_training"><img src="assets/sigil-python_training.svg" alt="" align="left" width="17%"></a>
 
-| Repo | What it is | Stack |
-|---|---|---|
-| [`python_training`](https://github.com/mhdk1602/python_training) | Cumulative DE curriculum. 84 notebooks across 17 chapters, a full-stack trading platform, a retrieval lab with citations, and the seven browser labs above. [Live site](https://mhdk1602.github.io/python_training/). | ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![TS](https://img.shields.io/badge/-TS-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs) ![FastAPI](https://img.shields.io/badge/-FastAPI-005571?style=flat-square&logo=fastapi) ![Postgres](https://img.shields.io/badge/-Postgres-316192?style=flat-square&logo=postgresql&logoColor=white) |
-| [`galatiq-invoice-processing`](https://github.com/mhdk1602/galatiq-invoice-processing) | Multi-agent invoice pipeline covering extraction, validation, approval, and payment, with rule-based fallback. | ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-005571?style=flat-square&logo=fastapi) ![SQLite](https://img.shields.io/badge/-SQLite-07405e?style=flat-square&logo=sqlite&logoColor=white) ![xAI](https://img.shields.io/badge/-xAI_Grok-000?style=flat-square) |
-| [`cursor-hud-themes`](https://github.com/mhdk1602/cursor-hud-themes) | Sci-fi HUD themes for Cursor and VS Code. JARVIS holographic wireframes, neon dragon magenta, arc reactor watermarks, animated borders. | ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![VS_Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+**[`python_training`](https://github.com/mhdk1602/python_training)** · [live site](https://mhdk1602.github.io/python_training/)
 
-## Featured Research
+This is a cumulative data engineering curriculum with 84 notebooks across 17 chapters. It includes a full-stack trading platform, a retrieval lab with grounded answers, and the seven browser labs above.
+<br><sub>Python · TypeScript · Next.js · FastAPI · Postgres</sub>
 
-Four Zenodo records across three projects. Zenodo is an archive, so these carry DOIs and version history rather than journal review, and the DOIs below are concept DOIs that always resolve to the current version.
+<br clear="left">
 
-The price-volume paper closes a loop I opened in 2013. My MSc at the Institute of Telecommunications, King's College London, supervised by Enzo De Sena, asked whether the fractal dimension of a stock's price series relates to its average trading volume across NYSE listings, and found a weak but significant association. Thirteen years later I put the same question through DFA, block bootstrap, and cluster-robust panel inference on 488 firms. The coupling is real and it lives within firms, not across them. The forecasting claim did not survive. [Original 2013 report](https://github.com/mhdk1602/fractal-pv-coupling/blob/master/research/lineage/hari_2013_msc_fractal_modelling_kcl.pdf).
+<a href="https://github.com/mhdk1602/galatiq-invoice-processing"><img src="assets/sigil-galatiq-invoice-processing.svg" alt="" align="left" width="17%"></a>
 
-| Repo | Result | Artifact |
-|---|---|---|
-| [`multiscale-governance-descriptors`](https://github.com/mhdk1602/multiscale-governance-descriptors) | Lineage topology under-determines governance maturity, and the negative result is the contribution. A spectral-gap correlation with documentation rate at Spearman `rho = -0.71` collapses to `p = 1.000` under layer-stratified permutation, so the signal was source-staging-mart architecture rather than governance. The node-level classifier that does work reproduces the published centrality finding of Chen et al. (2023) on the same graphs, carried by PageRank and out-degree, with this project's own D1-D4 descriptors absent from the model. | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20099999-2f6f8f?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.20099999) |
-| [`fractal-pv-coupling`](https://github.com/mhdk1602/fractal-pv-coupling) | Volatility and volume persistence co-evolve within firms across 488 S&P 500 equities (mean `r = 0.531`, median `0.615`, positive in 92.7% of firms and present in all eleven GICS sectors). The coupling index forecasts none of the ten forward outcomes tested. An earlier positive illiquidity result traced to a share-volume Amihud denominator picking up price level, and under the standard dollar-volume convention the 95% CI rules out any standardized effect above `0.10` SD. | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19611543-2f6f8f?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.19611543) |
-| [`hurst-aware-partitioning`](https://github.com/mhdk1602/hurst-aware-partitioning) | Pre-registered benchmark of Hurst-aware chunk-boundary partitioning against TimescaleDB-style and CUSUM baselines on long-range-dependent series. Protocol and scaffolding only, no results on the registered datasets yet. | [![DOI](https://img.shields.io/badge/code%2Fprereg-10.5281%2Fzenodo.20188013-2f6f8f?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.20188013) [![DOI](https://img.shields.io/badge/paper-10.5281%2Fzenodo.20192400-6ea8fe?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.20192400) |
-| [`fractal-ann-diagnostics`](https://github.com/mhdk1602/fractal-ann-diagnostics) | Now FractalGuard RAG. Authorization decides what a retrieval system is allowed to search, and query-local geometry prices the search effort inside that authorized slice. Indexes build from authorized rows only, and every returned ID is rechecked against policy before emission. | v0.3 draft protocol, DOI reserved but not minted |
-| [`fractal-indexing-viz`](https://github.com/mhdk1602/fractal-indexing-viz) | Streamlit views. Hilbert + D2 heatmap, HNSW layers coloured by LID, streaming MFDFA, box-counting walk-through. | companion to the indexing program |
-| [`fractal-pv-dashboard`](https://github.com/mhdk1602/fractal-pv-dashboard) | Interactive explorer for the price-volume coupling paper. | [![Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fractal-pv.streamlit.app) |
+**[`galatiq-invoice-processing`](https://github.com/mhdk1602/galatiq-invoice-processing)**
 
-**Looking for collaborators** on governance-graph descriptors, fractal indexing benchmarks, and replications of the pre-registered studies. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/dinesh-m-039533189/); the fastest way to start is an issue on the relevant repo.
+This four-agent invoice pipeline covers extraction, validation, approval, and payment. Grok does the reasoning, and the pipeline has a deterministic fallback.
+<br><sub>Python · FastAPI · SQLite · xAI Grok</sub>
 
----
+<br clear="left">
 
-## Tech Stack
+<a href="https://github.com/mhdk1602/cursor-hud-themes"><img src="assets/sigil-cursor-hud-themes.svg" alt="" align="left" width="17%"></a>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,flask,graphql,postgres,dynamodb,redis&perline=10&theme=dark" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,github,githubactions,pytorch,tensorflow,elasticsearch&perline=10&theme=dark" />
-  </a>
-</p>
+**[`cursor-hud-themes`](https://github.com/mhdk1602/cursor-hud-themes)**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic_Claude-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/NetworkX-008080?style=flat-square" />
-  <img src="https://img.shields.io/badge/Apollo_GraphQL-311C87?style=flat-square&logo=apollographql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hasura-1EB4D4?style=flat-square&logo=hasura&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/HashiCorp_Vault-FFEC6E?style=flat-square&logo=vault&logoColor=000" />
-  <img src="https://img.shields.io/badge/Octopus_Deploy-2F93E0?style=flat-square&logo=octopusdeploy&logoColor=white" />
-</p>
+These are sci-fi HUD themes for Cursor and VS Code. The set has holographic wireframe grids, breathing glows, animated borders, and arc reactor watermarks.
+<br><sub>CSS · VS Code</sub>
 
----
+<br clear="left">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-narrow.svg">
+  <img src="assets/stack.svg" alt="Stack. Languages: Python, TypeScript, React, Next.js, FastAPI, Flask, GraphQL, Apollo GraphQL. Data: Snowflake, dbt, Postgres, DynamoDB, Redis, Elasticsearch, Apache Spark, Hasura. AI and research: PyTorch, TensorFlow, scikit-learn, LangChain, Anthropic Claude, NetworkX. Platform: AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions, HashiCorp Vault, Octopus Deploy." width="100%">
+</picture>
 
 <details>
-<summary><b>What I build at work (private repos)</b></summary>
-<br/>
+<summary><b>What I build at work (private repositories)</b></summary>
+<br>
 
 | Project | What it does | Stack |
 |---|---|---|
-| **CV Pricing Recommender** | ML pricing recommendations served to consultants in production via ClientView. | scikit-learn, FastAPI, React, Azure, Snowflake |
-| **Enterprise Data Platform** | Founding architect. 1,100+ commits. 90+ internal docs. | dbt, Snowflake, Python, Kubernetes, Vault |
-| **DE Training Curriculum** | 50+ notebooks teaching data engineering through GenAI. | Jupyter, Flask, PostgreSQL, Hasura, Next.js, Claude |
-| **Multi-Agent Invoice Processing** | 4-stage LLM pipeline with rule-based fallback. | FastAPI, xAI Grok, SQLite, Pydantic |
-| **Healthcare Entity Resolution** | Fuzzy + embedding-based facility matching across databases. | BERT, RoBERTa, GPT-3, spaCy, Annoy |
+| **Pricing recommender** | ML pricing recommendations served in production. | scikit-learn, FastAPI, React, Azure, Snowflake |
+| **Enterprise data platform** | Founding architect. 1,100+ commits. 90+ internal docs. | dbt, Snowflake, Python, Kubernetes, Vault |
+| **DE training curriculum** | 50+ notebooks teaching data engineering through GenAI. | Jupyter, Flask, PostgreSQL, Hasura, Next.js, Claude |
+| **Healthcare entity resolution** | Fuzzy and embedding-based facility matching across databases. | BERT, RoBERTa, GPT-3, spaCy, Annoy |
 
 </details>
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plate-05-signal-narrow.svg">
+  <img src="assets/plate-05-signal.svg" alt="Signal" width="100%">
+</picture>
 
-## GitHub Signal
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mhdk1602/mhdk1602/live/signal-narrow.svg">
+  <img src="https://raw.githubusercontent.com/mhdk1602/mhdk1602/live/signal.svg" alt="Public activity panel. Contribution counts for the last 256 days and the last 256 weeks, drawn along a Hilbert curve, with counts of public repositories, Zenodo DOIs, and live labs." width="100%">
+</picture>
 
-<p align="center">
-  <img src="assets/github-signal.svg" alt="GitHub signal. Most commits ship through private enterprise repos. The public footprint is a deliberate sample of 12 public repos, 4 Zenodo DOIs across 3 research projects, and 7 live studios." width="100%">
-</p>
+Each node is one day on the left and one week on the right. Both blocks run in time order along an order-4 Hilbert curve, so days that are close in time stay close on the page. A scheduled job redraws the panel every day from the public record. Most of my commits are in private repositories, so the public graph is a sample.
 
-<p align="center">
-  <i>Most of my commits live in private enterprise repos. What's public is a deliberate sample, not the whole graph.</i>
-</p>
+<img src="assets/divider.svg" alt="" width="100%">
 
-<img src="assets/footer-wave.svg" alt="" width="100%">
+<sub>Code in <a href="https://github.com/mhdk1602/mhdk1602/tree/main/engine">engine/</a> draws every panel on this page, and nothing is fetched from a widget service. The banner is the Mandelbrot set at the Misiurewicz point M(4,1), where the set is asymptotically self-similar (Tan Lei, 1990). A magnification of 2.3438 with a turn of 1.34 degrees returns the same picture. The zoom therefore has no last frame. Each sigil is a Julia set whose parameter comes from a hash of the repository name. The five section plates run in order of Hausdorff dimension, from the Cantor set at 0.6309 to the Hilbert curve at 2.</sub>
