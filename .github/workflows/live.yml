@@ -1,0 +1,52 @@
+name: live signal
+
+# Redraws the activity panel once a day and commits it to the "live" branch.
+# The README on main points at that file, so main itself is never touched by this job.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-signal
+  cancel-in-progress: false
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Draw the signal panel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 engine/live.py --out out/signal.svg
+
+      - name: Publish to the live branch
+        run: |
+          if [ ! -s out/signal.svg ] || [ ! -s out/signal-narrow.svg ]; then
+            echo "::warning::no panel was drawn, the published one stays in place"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin live; then
+            git worktree add -B live ../live FETCH_HEAD
+          else
+            git worktree add --detach ../live
+            git -C ../live switch --orphan live
+          fi
+          cp out/signal.svg out/signal-narrow.svg ../live/
+          cd ../live
+          git add signal.svg signal-narrow.svg
+          if git diff --cached --quiet; then
+            echo "panel unchanged"
+          else
+            git commit --quiet -m "Signal panel for $(date -u +%F)"
+            git push origin live
+          fi
